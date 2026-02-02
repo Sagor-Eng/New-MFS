@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mfs</title>
+    <link rel="stylesheet" href="src/output.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Google font Start  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Gravitas+One&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!-- Google font End -->
+</head>
+
+<body>
+    <div id="fristPart" class="text-center">
+        <div class="mockup-phone h-190 ">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display text-white grid place-content-center bg-[#F4F5F7] relative pt-26.5">
+                <div class="absolute text-center pt-35 pl-15">
+                    <picture> <img src="assets/Group 1.png" alt="Group 1.png"></picture>
+                </div>
+                <div class="hero bg-base-200">
+                    <div class="hero-content">
+                        <div class="card bg-[#ffff]  w-93 shrink-0 shadow-2xl">
+                            <div class="card-body">
+                                <fieldset class="fieldset">
+                                    <label class="label text-black">Email</label>
+                                    <input id="PnNum" type="text" class="input text-black placeholder:text-[#313647]"
+                                        placeholder="Enter your number (Type-017)" />
+                                    <label class="label text-black">Password</label>
+                                    <input id="pin" type="password" class="input text-black placeholder:text-[#313647]"
+                                        placeholder="Enter 4 Digit Pin (Type-1234)" />
+                                    <button id="loginBtn" class="btn bg-[#0874F2] tn-neutral mt-4">Login</button>
+                                    <div id="loginError" role="alert" class="alert alert-info hidden">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                            class="h-6 w-6 shrink-0 stroke-current">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <span>Something Is Mising !!!</span>
+                                    </div>
+                                    <div id="successError" role="alert" class="alert alert-success hidden">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 shrink-0 stroke-current"
+                                            fill="none" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                        </svg>
+                                        <span>Your Login Successfull...</span>
+                                    </div>
+                                </fieldset>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- second page Start  -->
+    <div id="secondPart" class="text-center hidden">
+        <div class="mockup-phone h-190 ">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display text-white pt-20 bg-[#F4F5F7]">
+                <div class="w-mcon mx-auto">
+                    <div class="flex justify-between">
+                        <div class="flex">
+                            <picture><img src="assets/logo1.png" alt="logo1.png"></picture>
+                            <div class="">
+                                <h1 class="text-[18px] font-extrabold text-black">$45000</h1>
+                                <p class="text-[14px] font-normal text-[rgba(8,8,8,0.67)]">Available Balance</p>
+                            </div>
+                        </div>
+
+                        <div class="">
+                            <a href="#"
+                                class="outline hover:bg-[#0874F2] hover:duration-1000 px-3 py-2.5 rounded-2xl text-[#08080880] font-normal text-[14px]">Log
+                                Out</a>
+                        </div>
+                    </div>
+                    <div class="pt-6">
+                        <h3 class="text-[#080808] text-[24px] font-normal text-left">🔥 Welcome to Payooo!</h3>
+                        <p class="w-mcon h-12.5 text-[16px] font-normal text-[rgba(8,8,8,0.67)] text-left">Enjoy easy
+                            and convenient financial services with us. Cashout charge is low and </p>
+                    </div>
+                    <div class="flex justify-between pt-6">
+                        <div
+                            class="outline-2 px-6.5 py-5 text-[14px] outline-[rgba(8,8,8,0.09)]  flex flex-col items-center justify-center text-center gap-2">
+                            <picture class="content-center"><img src="assets/wallet 1.png" alt="wallet 1.png"></picture>
+                            <p class="text-[#080808] font-normal">Add Money</p>
+                        </div>
+                        <div
+                            class="outline-2 px-[35.5px] py-5 text-[14px] outline-[rgba(8,8,8,0.09)]  flex flex-col items-center justify-center text-center gap-2">
+                            <picture class="content-center"><img src="assets/send 1.png" alt="send 1.png"></picture>
+                            <p class="text-[#080808] font-normal">Cashout</p>
+                        </div>
+                        <div
+                            class="outline-2 px-[12.5px] py-5 text-[14px] outline-[rgba(8,8,8,0.09)]  flex flex-col items-center justify-center text-center gap-2">
+                            <picture class="content-center"><img src="assets/money 1.png" alt="money 1.png"></picture>
+                            <p class="text-[#080808] font-normal">Transfer Money</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-between pt-6">
+                        <div
+                            class="outline-2 px-6.5 py-5 text-[14px] outline-[rgba(8,8,8,0.09)]  flex flex-col items-center justify-center text-center gap-2">
+                            <picture class="content-center"><img src="assets/financial 1.png" alt="financial 1.png">
+                            </picture>
+                            <p class="text-[#080808] font-normal">Get Bonus</p>
+                        </div>
+                        <div
+                            class="outline-2 px-[35.5px] py-5 text-[14px] outline-[rgba(8,8,8,0.09)]  flex flex-col items-center justify-center text-center gap-2">
+                            <picture class="content-center"><img src="assets/purse 1.png" alt="purse 1.png"></picture>
+                            <p class="text-[#080808] font-normal">Pay Bill</p>
+                        </div>
+                        <div
+                            class="outline-2 px-[12.5px] py-5 text-[14px] outline-[rgba(8,8,8,0.09)]  flex flex-col items-center justify-center text-center gap-2">
+                            <picture class="content-center"><img src="assets/Group.png" alt="Group.png"></picture>
+                            <p class="text-[#080808] font-normal">Transactions</p>
+                        </div>
+                    </div>
+                    <div class="pt-6">
+                        <div class="flex justify-between items-center pb-4">
+                            <h2 class="text-[18px] font-semibold text-[#080808]">Latest Payment</h2>
+                            <a href="#" class="text-[14px] text-[#08080880] font-normal">View All</a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl px-4 py-3 flex items-center justify-between shadow-sm">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-full bg-[#ffff] flex items-center justify-center">
+                                <img src="assets/wallet 1.png" class="w-6" alt="wallet 1.png">
+                            </div>
+                            <div>
+                                <h4 class="text-[16px] font-semibold text-black">Electricity Bill</h4>
+                                <p class="text-[12px] text-[rgba(8,8,8,0.3)]">Today 01:44 AM</p>
+                            </div>
+                        </div>
+                        <span class="text-[#08080880] text-xl">:</span>
+                    </div>
+                    <div class="bg-white rounded-2xl px-4 py-3 flex items-center justify-between shadow-sm mt-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-full bg-[#ffff] flex items-center justify-center">
+                                <img src="assets/wallet 1.png" class="w-6" alt="wallet 1.png">
+                            </div>
+                            <div>
+                                <h4 class="text-[16px] font-semibold text-black">Bank Deposit</h4>
+                                <p class="text-[12px] text-[rgba(8,8,8,0.3)]">Today 01:44 AM</p>
+                            </div>
+                        </div>
+                        <span class="text-[#08080880] text-xl">:</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- second page end  -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

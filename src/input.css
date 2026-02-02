@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+    @theme {
+        --max-w-mcon: 400px;
+    }
+}
+
+@theme {
+    --font-out: "Outfit", sans-serif;
+}
